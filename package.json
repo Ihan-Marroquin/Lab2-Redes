@@ -1,0 +1,9 @@
+{
+  "name": "redes-lab2",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Emisor y receptor para detección y corrección de errores",
+  "scripts": {
+    "test:sender": "node tests/test_sender.js"
+  }
+}

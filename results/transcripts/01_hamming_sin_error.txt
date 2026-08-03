@@ -1,0 +1,21 @@
+TERMINAL DEL EMISOR
+--- Emisor ---
+Mensaje: Redes
+Algoritmo: hamming
+ASCII binario: 0101001001100101011001000110010101110011
+Trama protegida: 100010110010100111000101100011010100100111000101110011100011
+Probabilidad de error: 0
+Bits modificados: ninguno
+Overhead: 20 bits (50.00%)
+
+--- Resultado del receptor ---
+Estado: ok
+Integridad: válida
+Mensaje recibido: Redes
+Detalle: No se encontraron errores.
+
+TERMINAL DEL RECEPTOR
+Receptor escuchando en 127.0.0.1:51552
+Conexión desde 127.0.0.1:51553
+[OK] No se encontraron errores.
+Mensaje: Redes

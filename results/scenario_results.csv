@@ -1,0 +1,19 @@
+message_id,message,message_bytes,algorithm,scenario,forced_flips,status,integrity,received_message,correct_delivery,overhead_bits,overhead_percent,detail
+M1,Redes,5,hamming,sin_error,ninguno,ok,True,Redes,True,20,50,No se encontraron errores.
+M1,Redes,5,hamming,un_error,3,corrected,True,Redes,True,20,50,Se corrigieron 1 bloque(s) Hamming.
+M1,Redes,5,hamming,dos_errores_mismo_bloque,"3,5",corrected,True,²edes,False,20,50,Se corrigieron 1 bloque(s) Hamming.
+M1,Redes,5,crc32,sin_error,ninguno,ok,True,Redes,True,32,80,El residuo CRC-32 fue cero.
+M1,Redes,5,crc32,un_error,3,error,False,,False,32,80,CRC-32 detectó una trama alterada; el mensaje fue descartado.
+M1,Redes,5,crc32,dos_errores_mismo_bloque,"3,5",error,False,,False,32,80,CRC-32 detectó una trama alterada; el mensaje fue descartado.
+M2,Mensaje de enlace,17,hamming,sin_error,ninguno,ok,True,Mensaje de enlace,True,68,50,No se encontraron errores.
+M2,Mensaje de enlace,17,hamming,un_error,3,corrected,True,Mensaje de enlace,True,68,50,Se corrigieron 1 bloque(s) Hamming.
+M2,Mensaje de enlace,17,hamming,dos_errores_mismo_bloque,"3,5",corrected,True,­ensaje de enlace,False,68,50,Se corrigieron 1 bloque(s) Hamming.
+M2,Mensaje de enlace,17,crc32,sin_error,ninguno,ok,True,Mensaje de enlace,True,32,23.53,El residuo CRC-32 fue cero.
+M2,Mensaje de enlace,17,crc32,un_error,3,error,False,,False,32,23.53,CRC-32 detectó una trama alterada; el mensaje fue descartado.
+M2,Mensaje de enlace,17,crc32,dos_errores_mismo_bloque,"3,5",error,False,,False,32,23.53,CRC-32 detectó una trama alterada; el mensaje fue descartado.
+M3,Laboratorio de deteccion y correccion de errores,48,hamming,sin_error,ninguno,ok,True,Laboratorio de deteccion y correccion de errores,True,192,50,No se encontraron errores.
+M3,Laboratorio de deteccion y correccion de errores,48,hamming,un_error,3,corrected,True,Laboratorio de deteccion y correccion de errores,True,192,50,Se corrigieron 1 bloque(s) Hamming.
+M3,Laboratorio de deteccion y correccion de errores,48,hamming,dos_errores_mismo_bloque,"3,5",corrected,True,¬aboratorio de deteccion y correccion de errores,False,192,50,Se corrigieron 1 bloque(s) Hamming.
+M3,Laboratorio de deteccion y correccion de errores,48,crc32,sin_error,ninguno,ok,True,Laboratorio de deteccion y correccion de errores,True,32,8.33,El residuo CRC-32 fue cero.
+M3,Laboratorio de deteccion y correccion de errores,48,crc32,un_error,3,error,False,,False,32,8.33,CRC-32 detectó una trama alterada; el mensaje fue descartado.
+M3,Laboratorio de deteccion y correccion de errores,48,crc32,dos_errores_mismo_bloque,"3,5",error,False,,False,32,8.33,CRC-32 detectó una trama alterada; el mensaje fue descartado.

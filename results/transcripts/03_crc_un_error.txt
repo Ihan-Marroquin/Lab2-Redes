@@ -1,0 +1,19 @@
+TERMINAL DEL EMISOR
+--- Emisor ---
+Mensaje: Mensaje de enlace
+Algoritmo: crc32
+ASCII binario: 010011010110010101101110011100110110000101101010011001010010000001100100011001010010000001100101... (136 bits)
+Trama protegida: 010011010110010101101110011100110110000101101010011001010010000001100100011001010010000001100101... (168 bits)
+Probabilidad de error: 0
+Bits modificados: 8
+Overhead: 32 bits (23.53%)
+
+--- Resultado del receptor ---
+Estado: error
+Integridad: inválida
+Detalle: CRC-32 detectó una trama alterada; el mensaje fue descartado.
+
+TERMINAL DEL RECEPTOR
+Receptor escuchando en 127.0.0.1:51556
+Conexión desde 127.0.0.1:51557
+[ERROR] CRC-32 detectó una trama alterada; el mensaje fue descartado.

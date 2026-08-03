@@ -1,0 +1,22 @@
+TERMINAL DEL EMISOR
+--- Emisor ---
+Mensaje: Mensaje de enlace
+Algoritmo: hamming
+ASCII binario: 010011010110010101101110011100110110000101101010011001010010000001100100011001010010000001100101... (136 bits)
+Trama protegida: 010010011101100111000101110011011110110011100011110111010001100011001010100111000101010101000000... (204 bits)
+Probabilidad de error: 0
+Bits modificados: 3
+Overhead: 68 bits (50.00%)
+
+--- Resultado del receptor ---
+Estado: corrected
+Integridad: válida
+Mensaje recibido: Mensaje de enlace
+Posiciones corregidas: 3
+Detalle: Se corrigieron 1 bloque(s) Hamming.
+
+TERMINAL DEL RECEPTOR
+Receptor escuchando en 127.0.0.1:51554
+Conexión desde 127.0.0.1:51555
+[CORRECTED] Se corrigieron 1 bloque(s) Hamming.
+Mensaje: Mensaje de enlace
